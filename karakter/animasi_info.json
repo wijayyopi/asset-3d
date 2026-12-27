@@ -1,0 +1,560 @@
+{
+ "dribble_idle_kanan": {
+  "kategori": "Dribble",
+  "keterangan": "Dribble di tempat, tangan kanan",
+  "durasi": 1.36,
+  "loop": true,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "dribble_idle_kiri": {
+  "kategori": "Dribble",
+  "keterangan": "Dribble di tempat, tangan kiri",
+  "durasi": 1.36,
+  "loop": true,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "dribble_rendah_protect": {
+  "kategori": "Dribble",
+  "keterangan": "Dribble rendah, lindungi bola dari bek",
+  "durasi": 0.92,
+  "loop": true,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "dribble_jalan": {
+  "kategori": "Dribble",
+  "keterangan": "Jalan sambil dribble",
+  "durasi": 1.16,
+  "loop": true,
+  "kecepatan_m_s": 1.0,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "dribble_jogging": {
+  "kategori": "Dribble",
+  "keterangan": "Jogging sambil dribble",
+  "durasi": 0.72,
+  "loop": true,
+  "kecepatan_m_s": 2.81,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "dribble_sprint": {
+  "kategori": "Dribble",
+  "keterangan": "Fast break, dribble sprint",
+  "durasi": 0.64,
+  "loop": true,
+  "kecepatan_m_s": 5.04,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "pegang_bola_triple_threat": {
+  "kategori": "Dribble",
+  "keterangan": "Idle pegang bola (triple threat)",
+  "durasi": 2.4,
+  "loop": true,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "crossover_kanan_ke_kiri": {
+  "kategori": "Dribble move",
+  "keterangan": "Crossover",
+  "durasi": 0.9,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "between_the_legs_kanan_ke_kiri": {
+  "kategori": "Dribble move",
+  "keterangan": "Dribble lewat bawah kaki",
+  "durasi": 1.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "behind_the_back_kanan_ke_kiri": {
+  "kategori": "Dribble move",
+  "keterangan": "Dribble belakang punggung",
+  "durasi": 1.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "hesitation": {
+  "kategori": "Dribble move",
+  "keterangan": "Hesitation: pura-pura berhenti lalu meledak maju",
+  "durasi": 1.15,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "spin_move": {
+  "kategori": "Dribble move",
+  "keterangan": "Spin move, putar badan lalu ganti tangan",
+  "durasi": 1.15,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "slam_dunk_satu_tangan": {
+  "kategori": "Dunk",
+  "keterangan": "Slam dunk satu tangan (kanan)",
+  "durasi": 2.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.22
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "slam": 1.16,
+   "land": 1.6
+  }
+ },
+ "slam_dunk_dua_tangan": {
+  "kategori": "Dunk",
+  "keterangan": "Slam dunk dua tangan",
+  "durasi": 2.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.22
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "slam": 1.16,
+   "land": 1.6
+  }
+ },
+ "dunk_tomahawk": {
+  "kategori": "Dunk",
+  "keterangan": "Tomahawk dunk (bola ditarik jauh ke belakang kepala)",
+  "durasi": 2.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.22
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "slam": 1.16,
+   "land": 1.6
+  }
+ },
+ "dunk_windmill": {
+  "kategori": "Dunk",
+  "keterangan": "Windmill dunk (ayunan lengan melingkar)",
+  "durasi": 2.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.22
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "slam": 1.16,
+   "land": 1.6
+  }
+ },
+ "dunk_360": {
+  "kategori": "Dunk",
+  "keterangan": "360 dunk, putar penuh di udara",
+  "durasi": 2.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.22
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "slam": 1.16,
+   "land": 1.6
+  }
+ },
+ "dunk_reverse": {
+  "kategori": "Dunk",
+  "keterangan": "Reverse dunk, slam sambil membelakangi ring",
+  "durasi": 2.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.16
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "slam": 1.16,
+   "land": 1.6
+  }
+ },
+ "layup_kanan": {
+  "kategori": "Layup",
+  "keterangan": "Layup kanan (finger roll)",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.3
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "release": 1.04,
+   "land": 1.46
+  }
+ },
+ "layup_kiri": {
+  "kategori": "Layup",
+  "keterangan": "Layup kiri (finger roll)",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   -0.0,
+   3.3
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "release": 1.04,
+   "land": 1.46
+  }
+ },
+ "reverse_layup": {
+  "kategori": "Layup",
+  "keterangan": "Reverse layup, lewati ring lalu lempar ke belakang",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   2.45
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "release": 1.2,
+   "land": 1.46
+  }
+ },
+ "floater": {
+  "kategori": "Layup",
+  "keterangan": "Floater / tear drop di atas bek tinggi",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   4.3
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "release": 0.98,
+   "land": 1.46
+  }
+ },
+ "eurostep_layup": {
+  "kategori": "Layup",
+  "keterangan": "Eurostep: langkah ke kanan, lalu ke kiri, finish",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.45,
+   3.3
+  ],
+  "event_detik": {
+   "takeoff": 0.66,
+   "release": 1.04,
+   "land": 1.46
+  }
+ },
+ "jump_shot": {
+  "kategori": "Shooting",
+  "keterangan": "Jump shot",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": [
+   0.0,
+   4.2
+  ],
+  "event_detik": {
+   "takeoff": 0.46,
+   "release": 0.8,
+   "land": 1.14
+  }
+ },
+ "fadeaway": {
+  "kategori": "Shooting",
+  "keterangan": "Fadeaway, badan condong menjauh dari ring",
+  "durasi": 2.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   4.2
+  ],
+  "event_detik": {
+   "takeoff": 0.46,
+   "release": 0.8,
+   "land": 1.14
+  }
+ },
+ "free_throw": {
+  "kategori": "Shooting",
+  "keterangan": "Free throw dengan ritual 2x dribble",
+  "durasi": 3.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": [
+   0.0,
+   4.2
+  ],
+  "event_detik": {
+   "release": 2.38
+  }
+ },
+ "step_back_jumper": {
+  "kategori": "Shooting",
+  "keterangan": "Step back jumper",
+  "durasi": 2.6,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": true,
+  "posisi_ring_xz": [
+   0.0,
+   3.6
+  ],
+  "event_detik": {
+   "takeoff": 1.06,
+   "release": 1.4,
+   "land": 1.74
+  }
+ },
+ "pump_fake": {
+  "kategori": "Shooting",
+  "keterangan": "Pump fake, pura-pura menembak",
+  "durasi": 1.3,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "fake_top": 0.5
+  }
+ },
+ "hook_shot": {
+  "kategori": "Shooting",
+  "keterangan": "Hook shot tangan kanan",
+  "durasi": 1.8,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": [
+   0.4,
+   3.4
+  ],
+  "event_detik": {
+   "release": 0.86
+  }
+ },
+ "chest_pass": {
+  "kategori": "Passing",
+  "keterangan": "Chest pass",
+  "durasi": 1.1,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "release": 0.42
+  }
+ },
+ "bounce_pass": {
+  "kategori": "Passing",
+  "keterangan": "Bounce pass",
+  "durasi": 1.1,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "release": 0.44
+  }
+ },
+ "overhead_pass": {
+  "kategori": "Passing",
+  "keterangan": "Overhead pass",
+  "durasi": 1.2,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "release": 0.54
+  }
+ },
+ "tangkap_bola": {
+  "kategori": "Passing",
+  "keterangan": "Menerima operan (catch)",
+  "durasi": 1.1,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "catch": 0.44
+  }
+ },
+ "defense_stance": {
+  "kategori": "Defense",
+  "keterangan": "Kuda-kuda bertahan (idle)",
+  "durasi": 1.8,
+  "loop": true,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "defense_slide_kiri": {
+  "kategori": "Defense",
+  "keterangan": "Geser bertahan ke kiri",
+  "durasi": 0.72,
+  "loop": true,
+  "kecepatan_m_s": 0.62,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "defense_slide_kanan": {
+  "kategori": "Defense",
+  "keterangan": "Geser bertahan ke kanan",
+  "durasi": 0.72,
+  "loop": true,
+  "kecepatan_m_s": 0.62,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "steal": {
+  "kategori": "Defense",
+  "keterangan": "Steal / rebut bola dengan sabetan tangan",
+  "durasi": 1.0,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "steal_contact": 0.4
+  }
+ },
+ "block": {
+  "kategori": "Defense",
+  "keterangan": "Blok tembakan (swat tangan kanan)",
+  "durasi": 1.6,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "takeoff": 0.36,
+   "block_contact": 0.76,
+   "land": 1.14
+  }
+ },
+ "rebound": {
+  "kategori": "Defense",
+  "keterangan": "Rebound: loncat, ambil bola, amankan",
+  "durasi": 1.8,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {
+   "takeoff": 0.38,
+   "catch": 0.72,
+   "land": 1.22
+  }
+ },
+ "box_out": {
+  "kategori": "Defense",
+  "keterangan": "Box out: putar pantat, halangi lawan",
+  "durasi": 1.6,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "screen_pick": {
+  "kategori": "Off-ball",
+  "keterangan": "Pasang screen / pick",
+  "durasi": 1.6,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "jab_step": {
+  "kategori": "Off-ball",
+  "keterangan": "Jab step (tipuan langkah)",
+  "durasi": 1.2,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ },
+ "selebrasi": {
+  "kategori": "Selebrasi",
+  "keterangan": "Selebrasi fist pump dan lompat",
+  "durasi": 2.6,
+  "loop": false,
+  "kecepatan_m_s": null,
+  "root_motion": false,
+  "posisi_ring_xz": null,
+  "event_detik": {}
+ }
+}
